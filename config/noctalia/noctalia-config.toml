@@ -5,14 +5,15 @@ colorize_icons = true
 order = [ "default", "New", "wallpaper", "DP-1-bar" ]
 
     [bar.DP-1-bar]
-    background_opacity = 0.59999998658895493
-    center = [ "media" ]
+    background_opacity = 0.4999999888241291
+    center = [ "media", "audio_visualizer" ]
     enabled = true
     end = [ "clipboard", "network", "bluetooth", "volume", "notifications", "brightness", "battery", "control-center" ]
-    margin_ends = "28%"
+    margin_ends = "15%"
     position = "bottom"
     reserve_space = false
     show_on_workspace_switch = false
+    smart_auto_hide = true
     start = [ "wallpaper", "workspaces" ]
     thickness = 30
 
@@ -20,17 +21,17 @@ order = [ "default", "New", "wallpaper", "DP-1-bar" ]
         enabled = false
 
     [bar.New]
-    background_opacity = 0.59999998658895493
+    background_opacity = 0.4999999888241291
     color = "primary"
     enabled = true
-    end = [ "tray", "clipboard", "network", "bluetooth", "soundcore_2", "session" ]
+    end = [ "tray", "clipboard", "network", "bluetooth", "soundcore_2", "session", "input_volume" ]
     icon_color = "secondary"
     margin_ends = "0%"
     radius = 0
     reserve_space = false
     show_on_workspace_switch = false
     smart_auto_hide = true
-    start = [ "workspaces", "media", "w-engine-widget", "mpvpaper", "bar_2", "updates_2" ]
+    start = [ "workspaces", "media", "mpvpaper" ]
 
         [bar.New.dead_zone.actions]
         back = "desktop-widgets-toggle"
@@ -43,7 +44,7 @@ order = [ "default", "New", "wallpaper", "DP-1-bar" ]
     [bar.default]
     background_opacity = 0.19999999552965164
     capsule = true
-    capsule_opacity = 0.32999999262392521
+    capsule_opacity = 0.3299999926239252
     contact_shadow = true
     enabled = false
     end = [ "tray", "network", "bluetooth", "soundcore", "brightness", "control-center", "session" ]
@@ -65,7 +66,7 @@ order = [ "default", "New", "wallpaper", "DP-1-bar" ]
     enabled = true
     end = []
     margin_edge = 40
-    margin_ends = 750
+    margin_ends = "49%"
     padding = 0
     radius = 49
     reserve_space = false
@@ -86,19 +87,22 @@ show_shortcut_labels = false
     [[control_center.shortcuts]]
     type = "bluetooth"
 
+    [[control_center.shortcuts]]
+    type = "caffeine"
+
 [desktop_widgets]
 schema_version = 2
 widget_order = [
     "desktop-widget-0000000000000001",
     "desktop-widget-0000000000000002",
     "desktop-widget-0000000000000003",
-    "desktop-widget-0000000000000004",
     "desktop-widget-0000000000000005",
     "desktop-widget-0000000000000006",
     "desktop-widget-0000000000000007",
     "desktop-widget-0000000000000008",
     "desktop-widget-0000000000000009",
-    "desktop-widget-000000000000000a"
+    "desktop-widget-000000000000000a",
+    "desktop-widget-000000000000000b"
 ]
 
     [desktop_widgets.grid]
@@ -109,12 +113,12 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-0000000000000001]
     box_height = 0.0
     box_width = 0.0
-    cx = 1372.0
-    cy = 785.0
+    cx = 1312.69140625
+    cy = 784.42578125
     output = "HDMI-A-1"
     placement_height = 864.0
     placement_width = 1536.0
-    rotation = 0.0
+    rotation = -0.0
     type = "clock"
 
         [desktop_widgets.widget.desktop-widget-0000000000000001.settings]
@@ -125,8 +129,8 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-0000000000000002]
     box_height = 176.0
     box_width = 256.0
-    cx = 144.0
-    cy = 664.0
+    cx = 156.3309326171875
+    cy = 664.5767211914062
     output = "HDMI-A-1"
     placement_height = 864.0
     placement_width = 1536.0
@@ -141,8 +145,8 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-0000000000000003]
     box_height = 80.0
     box_width = 240.0
-    cx = 136.00001525878906
-    cy = 766.5
+    cx = 148.3309326171875
+    cy = 772.3125
     output = "HDMI-A-1"
     placement_height = 864.0
     placement_width = 1536.0
@@ -177,8 +181,8 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-0000000000000005]
     box_height = 112.0
     box_width = 384.0
-    cx = 768.0
-    cy = 802.95703125
+    cx = 752.0
+    cy = 806.5767211914062
     output = "HDMI-A-1"
     placement_height = 864.0
     placement_width = 1536.0
@@ -194,8 +198,8 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-0000000000000006]
     box_height = 0.0
     box_width = 0.0
-    cx = 384.0
-    cy = 796.95709228515625
+    cx = 427.1947326660156
+    cy = 806.5767211914062
     output = "HDMI-A-1"
     placement_height = 864.0
     placement_width = 1536.0
@@ -210,8 +214,8 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-0000000000000007]
     box_height = 160.0
     box_width = 480.0
-    cx = 1272.0
-    cy = 640.0
+    cx = 1430.3016357421875
+    cy = 720.0
     output = "HDMI-A-1"
     placement_height = 864.0
     placement_width = 1536.0
@@ -227,8 +231,8 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-0000000000000008]
     box_height = 128.0
     box_width = 448.0
-    cx = 1284.0
-    cy = 662.0
+    cx = 1312.0
+    cy = 704.0
     output = "HDMI-A-1"
     placement_height = 864.0
     placement_width = 1536.0
@@ -248,7 +252,7 @@ widget_order = [
     box_height = 96.0
     box_width = 144.0
     cx = 328.0
-    cy = 192.0
+    cy = 184.0
     output = "DP-1"
     placement_height = 720.0
     placement_width = 1280.0
@@ -262,8 +266,8 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-000000000000000a]
     box_height = 176.0
     box_width = 464.0
-    cx = 304.0
-    cy = 576.0
+    cx = 318.6432800292969
+    cy = 591.51953125
     output = "DP-1"
     placement_height = 720.0
     placement_width = 1280.0
@@ -276,6 +280,24 @@ widget_order = [
         color_2 = "secondary"
         mirrored = true
         show_when_idle = false
+
+    [desktop_widgets.widget.desktop-widget-000000000000000b]
+    box_height = 80.0
+    box_width = 240.0
+    cx = 148.3309326171875
+    cy = 832.0
+    output = "HDMI-A-1"
+    placement_height = 864.0
+    placement_width = 1536.0
+    rotation = 0.0
+    type = "sysmon"
+
+        [desktop_widgets.widget.desktop-widget-000000000000000b.settings]
+        background = false
+        color = "primary"
+        display = "gauge"
+        stat = "gpu_temp"
+        stat2 = "cpu_temp"
 
 [dock]
 colorize_icons = true
@@ -314,10 +336,9 @@ enabled = true
 schema_version = 2
 widget_order = [
     "lockscreen-login-box@HDMI-A-1",
-    "lockscreen-login-box@WL-1",
+    "lockscreen-login-box@DP-1",
     "lockscreen-widget-0000000000000001",
-    "lockscreen-widget-0000000000000002",
-    "lockscreen-login-box@DP-1"
+    "lockscreen-widget-0000000000000002"
 ]
 
     [lockscreen_widgets.grid]
@@ -327,9 +348,9 @@ widget_order = [
 
     [lockscreen_widgets.widget."lockscreen-login-box@DP-1"]
     box_height = 196.0
-    box_width = 720.0
+    box_width = 810.0
     cx = 640.0
-    cy = 598.66680908203125
+    cy = 598.6666870117188
     output = "DP-1"
     placement_height = 720.0
     placement_width = 1280.0
@@ -358,7 +379,7 @@ widget_order = [
     box_height = 196.0
     box_width = 810.0
     cx = 768.0
-    cy = 682.0
+    cy = 659.25
     output = "HDMI-A-1"
     placement_height = 864.0
     placement_width = 1536.0
@@ -387,7 +408,7 @@ widget_order = [
     box_height = 196.0
     box_width = 810.0
     cx = 768.5123291015625
-    cy = 673.85736083984375
+    cy = 673.8573608398438
     output = "WL-1"
     placement_height = 864.0
     placement_width = 1536.0
@@ -413,10 +434,10 @@ widget_order = [
         show_weather = true
 
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
-    box_height = 256.0
-    box_width = 272.0
+    box_height = 272.0
+    box_width = 288.0
     cx = 768.0
-    cy = 384.0
+    cy = 368.0
     output = "HDMI-A-1"
     placement_height = 864.0
     placement_width = 1536.0
@@ -426,31 +447,40 @@ widget_order = [
         [lockscreen_widgets.widget.lockscreen-widget-0000000000000001.settings]
         background = false
         clock_style = "analog"
-        color = "primary_container"
+        color = "primary"
 
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000002]
-    box_height = 576.0
-    box_width = 688.0
-    cx = 768.0
-    cy = 384.0
-    output = "HDMI-A-1"
-    placement_height = 864.0
-    placement_width = 1536.0
+    box_height = 80.0
+    box_width = 192.0
+    cx = 640.0
+    cy = 408.0
+    output = "DP-1"
+    placement_height = 720.0
+    placement_width = 1280.0
     rotation = 0.0
-    type = "fancy_audio_visualizer"
+    type = "audio_visualizer"
 
         [lockscreen_widgets.widget.lockscreen-widget-0000000000000002.settings]
         background = false
+        bands = 32
         bar_width = 0.30000000000000004
-        bloom_intensity = 0.40000000000000002
+        bloom_intensity = 0.4
         fade_when_idle = true
         inner_diameter = 0.75
         ring_opacity = 0.5
-        rotation_speed = 0.20000000000000001
+        rotation_speed = 0.2
+        show_when_idle = true
         visualization_mode = "wave"
 
 [notification]
 colorize_icons = true
+
+[osd]
+background_opacity = 0.5999999865889549
+border_color = "secondary"
+follow_focused_output = true
+orientation = "vertical"
+position_vertical = "center_right"
 
 [plugin_settings."dmopp/nixos-updates"]
 check_flatpak = false
@@ -464,6 +494,9 @@ flake_dir = "/home/jr/.config/nixos"
 [plugin_settings."noctalia/mpvpaper"]
 video_directory = "/home/jr/wallpapers"
 
+[plugin_settings."noctalia/wallpaper_depth"]
+threshold = 15
+
 [plugin_settings."nomadcxx/gamer-mode"]
 main_open_near_click = true
 
@@ -472,14 +505,15 @@ grid_columns = 3
 
 [plugins]
 enabled = [
-    "sankity/soundcore-buds",
     "gustav0ar/drive-health",
     "radimous/prismlauncher-instances",
     "dmopp/nixos-updates",
-    "noctalia/umbriel-companion",
     "noctalia/lyrics",
     "tadomika_ari/w-engine",
-    "noctalia/mpvpaper"
+    "noctalia/mpvpaper",
+    "joshuaslate/shelly",
+    "sankity/soundcore-buds",
+    "noctalia/wallhaven"
 ]
 
 [shell]
@@ -505,13 +539,17 @@ umbriel_overview_type_to_launch_enabled = true
     colorize_icons = true
     compact = true
     layout = "simple"
-    pinned = [ "zen-beta", "btop", "steam", "vesktop" ]
+    pinned = [ "zen", "btop", "steam", "vesktop" ]
     show_navigation_labels = false
     show_session_button = false
 
     [shell.panel]
     transparency_mode = "glass"
     wallpaper_placement = "floating"
+
+    [shell.screenshot]
+    confirm_region = true
+    directory = "~/.screenshots"
 
     [[shell.session.actions]]
     action = "lock"
@@ -566,26 +604,33 @@ wallpaper_scheme = "vibrant"
     community_ids = [ "spicetify", "pywalfox", "discord", "blender", "prismlauncher", "steam", "fastfetch", "yazi" ]
 
 [wallpaper]
-directory = "~/wallpapers"
+directory = "/home/jr/wallpapers"
+enabled = true
 fill_mode = "fit"
 
     [wallpaper.default]
     path = "/home/jr/wallpapers/0aeb7e0b07c4efe6f993f47ed60deabf21b77e8113c64531ea36950f687c424c.jpg"
 
     [wallpaper.last]
-    path = "/home/jr/.cache/noctalia/mpvpaper/HDMI-A-1_static.jpg"
+    path = "/home/jr/.cache/noctalia/mpvpaper/_home_jr_wallpapers_Wide_mp4.jpg"
 
     [wallpaper.monitors.DP-1]
-    path = "/home/jr/.cache/noctalia/mpvpaper/__static.jpg"
+    path = "/home/jr/.cache/noctalia/mpvpaper/_home_jr_wallpapers_Wide_mp4.jpg"
 
     [wallpaper.monitors.HDMI-A-1]
-    path = "/home/jr/.cache/noctalia/mpvpaper/HDMI-A-1_static.jpg"
+    path = "/home/jr/.cache/noctalia/mpvpaper/_home_jr_wallpapers_Wide_mp4.jpg"
 
 [weather]
 unit = "imperial"
 
 [widget.active_window]
 colorize_icons = true
+
+[widget.audio_visualizer]
+bands = 50
+color_2 = "tertiary"
+show_when_idle = true
+width = 100
 
 [widget.bar]
 type = "noctalia/umbriel-companion:bar"
@@ -604,7 +649,11 @@ show_label = true
 [widget.clock]
 format = "{:%I:%M}"
 
+[widget.input_volume]
+enabled = false
+
 [widget.media]
+hide_when_no_media = true
 peek = true
 peek_delay_ms = 300
 rotate_album_art = true
@@ -627,7 +676,7 @@ type = "sankity/soundcore-buds:soundcore"
 [widget.taskbar]
 colorize_icons = true
 enabled = false
-inactive_opacity = 0.10000000000000001
+inactive_opacity = 0.1
 
 [widget.tray]
 colorize_icons = true
