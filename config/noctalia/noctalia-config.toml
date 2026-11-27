@@ -1,0 +1,652 @@
+[audio]
+colorize_icons = true
+
+[bar]
+order = [ "default", "New", "wallpaper", "DP-1-bar" ]
+
+    [bar.DP-1-bar]
+    background_opacity = 0.59999998658895493
+    center = [ "media" ]
+    enabled = true
+    end = [ "clipboard", "network", "bluetooth", "volume", "notifications", "brightness", "battery", "control-center" ]
+    margin_ends = "28%"
+    position = "bottom"
+    reserve_space = false
+    show_on_workspace_switch = false
+    start = [ "wallpaper", "workspaces" ]
+    thickness = 30
+
+        [bar.DP-1-bar.monitor.HDMI-A-1]
+        enabled = false
+
+    [bar.New]
+    background_opacity = 0.59999998658895493
+    color = "primary"
+    enabled = true
+    end = [ "tray", "clipboard", "network", "bluetooth", "soundcore_2", "session" ]
+    icon_color = "secondary"
+    margin_ends = "0%"
+    radius = 0
+    reserve_space = false
+    show_on_workspace_switch = false
+    smart_auto_hide = true
+    start = [ "workspaces", "media", "w-engine-widget", "mpvpaper", "bar_2", "updates_2" ]
+
+        [bar.New.dead_zone.actions]
+        back = "desktop-widgets-toggle"
+        forward = "desktop-widgets-toggle-edit"
+        middle = "settings-toggle"
+
+        [bar.New.monitor.DP-1]
+        enabled = false
+
+    [bar.default]
+    background_opacity = 0.19999999552965164
+    capsule = true
+    capsule_opacity = 0.32999999262392521
+    contact_shadow = true
+    enabled = false
+    end = [ "tray", "network", "bluetooth", "soundcore", "brightness", "control-center", "session" ]
+    margin_ends = 0
+    radius = 0
+    reserve_space = false
+    show_on_workspace_switch = false
+    smart_auto_hide = true
+    start = [ "launcher", "workspaces", "media", "updates", "bar" ]
+
+        [bar.default.dead_zone.actions]
+        back = "desktop-widgets-toggle"
+        middle = "settings-toggle"
+
+    [bar.wallpaper]
+    auto_hide = true
+    background_opacity = 0.12999999709427357
+    center = [ "wallpaper" ]
+    enabled = true
+    end = []
+    margin_edge = 40
+    margin_ends = 750
+    padding = 0
+    radius = 49
+    reserve_space = false
+    show_on_workspace_switch = false
+    start = []
+    widget_spacing = 0
+
+        [bar.wallpaper.monitor.DP-1]
+        enabled = false
+
+[control_center]
+hidden_tabs = [ "power", "network" ]
+show_shortcut_labels = false
+
+    [[control_center.shortcuts]]
+    type = "wifi"
+
+    [[control_center.shortcuts]]
+    type = "bluetooth"
+
+[desktop_widgets]
+schema_version = 2
+widget_order = [
+    "desktop-widget-0000000000000001",
+    "desktop-widget-0000000000000002",
+    "desktop-widget-0000000000000003",
+    "desktop-widget-0000000000000004",
+    "desktop-widget-0000000000000005",
+    "desktop-widget-0000000000000006",
+    "desktop-widget-0000000000000007",
+    "desktop-widget-0000000000000008",
+    "desktop-widget-0000000000000009",
+    "desktop-widget-000000000000000a"
+]
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget.desktop-widget-0000000000000001]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 1372.0
+    cy = 785.0
+    output = "HDMI-A-1"
+    placement_height = 864.0
+    placement_width = 1536.0
+    rotation = 0.0
+    type = "clock"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000001.settings]
+        background = false
+        color = "tertiary"
+        format = "{:%I:%M:%S}"
+
+    [desktop_widgets.widget.desktop-widget-0000000000000002]
+    box_height = 176.0
+    box_width = 256.0
+    cx = 144.0
+    cy = 664.0
+    output = "HDMI-A-1"
+    placement_height = 864.0
+    placement_width = 1536.0
+    rotation = 0.0
+    type = "sysmon"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000002.settings]
+        background = false
+        stat = "cpu_usage"
+        stat2 = "gpu_usage"
+
+    [desktop_widgets.widget.desktop-widget-0000000000000003]
+    box_height = 80.0
+    box_width = 240.0
+    cx = 136.00001525878906
+    cy = 766.5
+    output = "HDMI-A-1"
+    placement_height = 864.0
+    placement_width = 1536.0
+    rotation = 0.0
+    type = "sysmon"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000003.settings]
+        background = false
+        color = "primary"
+        display = "gauge"
+        stat = "cpu_temp"
+        stat2 = "cpu_temp"
+
+    [desktop_widgets.widget.desktop-widget-0000000000000004]
+    box_height = 80.0
+    box_width = 240.0
+    cx = 139.91407775878906
+    cy = 818.95703125
+    output = "HDMI-A-1"
+    placement_height = 864.0
+    placement_width = 1536.0
+    rotation = 0.0
+    type = "sysmon"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000004.settings]
+        background = false
+        color = "secondary"
+        display = "gauge"
+        stat = "gpu_temp"
+        stat2 = "cpu_temp"
+
+    [desktop_widgets.widget.desktop-widget-0000000000000005]
+    box_height = 112.0
+    box_width = 384.0
+    cx = 768.0
+    cy = 802.95703125
+    output = "HDMI-A-1"
+    placement_height = 864.0
+    placement_width = 1536.0
+    rotation = 0.0
+    type = "audio_visualizer"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000005.settings]
+        background = false
+        bands = 36
+        color_2 = "secondary"
+        show_when_idle = false
+
+    [desktop_widgets.widget.desktop-widget-0000000000000006]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 384.0
+    cy = 796.95709228515625
+    output = "HDMI-A-1"
+    placement_height = 864.0
+    placement_width = 1536.0
+    rotation = 0.0
+    type = "sysmon"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000006.settings]
+        background = false
+        stat = "ram_pct"
+        stat2 = ""
+
+    [desktop_widgets.widget.desktop-widget-0000000000000007]
+    box_height = 160.0
+    box_width = 480.0
+    cx = 1272.0
+    cy = 640.0
+    output = "HDMI-A-1"
+    placement_height = 864.0
+    placement_width = 1536.0
+    rotation = 0.0
+    type = "lyrics"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000007.settings]
+        active_color = "tertiary"
+        background = false
+        color = "primary"
+        line_count = 3
+
+    [desktop_widgets.widget.desktop-widget-0000000000000008]
+    box_height = 128.0
+    box_width = 448.0
+    cx = 1284.0
+    cy = 662.0
+    output = "HDMI-A-1"
+    placement_height = 864.0
+    placement_width = 1536.0
+    rotation = 0.0
+    type = "noctalia/lyrics:desktop"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000008.settings]
+        active_color = "tertiary"
+        background = false
+        color = "primary_container"
+        font_size = 19
+        hide_when_idle = true
+        hide_when_no_media = true
+        width = 650
+
+    [desktop_widgets.widget.desktop-widget-0000000000000009]
+    box_height = 96.0
+    box_width = 144.0
+    cx = 328.0
+    cy = 192.0
+    output = "DP-1"
+    placement_height = 720.0
+    placement_width = 1280.0
+    rotation = 0.0
+    type = "weather"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000009.settings]
+        background = false
+        color = "tertiary"
+
+    [desktop_widgets.widget.desktop-widget-000000000000000a]
+    box_height = 176.0
+    box_width = 464.0
+    cx = 304.0
+    cy = 576.0
+    output = "DP-1"
+    placement_height = 720.0
+    placement_width = 1280.0
+    rotation = 0.0
+    type = "audio_visualizer"
+
+        [desktop_widgets.widget.desktop-widget-000000000000000a.settings]
+        background = false
+        bands = 36
+        color_2 = "secondary"
+        mirrored = true
+        show_when_idle = false
+
+[dock]
+colorize_icons = true
+
+[hot_corners.top_left]
+command = "overview-toggle"
+
+[idle]
+behavior_order = [ "lock", "screen-off", "lock-and-suspend" ]
+
+    [idle.behavior.lock]
+    action = "lock"
+    enabled = true
+    resume_command = "notify-send \"Welcome Back\""
+    timeout = 300.0
+
+    [idle.behavior.lock-and-suspend]
+    action = "lock_and_suspend"
+    enabled = false
+    timeout = 900.0
+
+    [idle.behavior.screen-off]
+    action = "screen_off"
+    enabled = false
+    timeout = 660.0
+
+[location]
+auto_locate = true
+
+[lockscreen]
+blurred_desktop = true
+grace_period_seconds = 5
+
+[lockscreen_widgets]
+enabled = true
+schema_version = 2
+widget_order = [
+    "lockscreen-login-box@HDMI-A-1",
+    "lockscreen-login-box@WL-1",
+    "lockscreen-widget-0000000000000001",
+    "lockscreen-widget-0000000000000002",
+    "lockscreen-login-box@DP-1"
+]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-1"]
+    box_height = 196.0
+    box_width = 720.0
+    cx = 640.0
+    cy = 598.66680908203125
+    output = "DP-1"
+    placement_height = 720.0
+    placement_width = 1280.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 768.0
+    cy = 682.0
+    output = "HDMI-A-1"
+    placement_height = 864.0
+    placement_width = 1536.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@WL-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 768.5123291015625
+    cy = 673.85736083984375
+    output = "WL-1"
+    placement_height = 864.0
+    placement_width = 1536.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@WL-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
+    box_height = 256.0
+    box_width = 272.0
+    cx = 768.0
+    cy = 384.0
+    output = "HDMI-A-1"
+    placement_height = 864.0
+    placement_width = 1536.0
+    rotation = 0.0
+    type = "clock"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000001.settings]
+        background = false
+        clock_style = "analog"
+        color = "primary_container"
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000002]
+    box_height = 576.0
+    box_width = 688.0
+    cx = 768.0
+    cy = 384.0
+    output = "HDMI-A-1"
+    placement_height = 864.0
+    placement_width = 1536.0
+    rotation = 0.0
+    type = "fancy_audio_visualizer"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000002.settings]
+        background = false
+        bar_width = 0.30000000000000004
+        bloom_intensity = 0.40000000000000002
+        fade_when_idle = true
+        inner_diameter = 0.75
+        ring_opacity = 0.5
+        rotation_speed = 0.20000000000000001
+        visualization_mode = "wave"
+
+[notification]
+colorize_icons = true
+
+[plugin_settings."dmopp/nixos-updates"]
+check_flatpak = false
+flake_dir = "/home/jr/.config/nixos"
+terminal = "kitty --class nixos-updates -e"
+update_command = "nix flake update --flake /home/jr/.config/nixos && nh os switch"
+
+[plugin_settings."mindnbytes/nix-status"]
+flake_dir = "/home/jr/.config/nixos"
+
+[plugin_settings."noctalia/mpvpaper"]
+video_directory = "/home/jr/wallpapers"
+
+[plugin_settings."nomadcxx/gamer-mode"]
+main_open_near_click = true
+
+[plugin_settings."tadomika_ari/w-engine"]
+grid_columns = 3
+
+[plugins]
+enabled = [
+    "sankity/soundcore-buds",
+    "gustav0ar/drive-health",
+    "radimous/prismlauncher-instances",
+    "dmopp/nixos-updates",
+    "noctalia/umbriel-companion",
+    "noctalia/lyrics",
+    "tadomika_ari/w-engine",
+    "noctalia/mpvpaper"
+]
+
+[shell]
+app_icon_color = "primary"
+avatar_path = "/home/jr/Downloads/dragon.jpg"
+card_borders = false
+niri_overview_type_to_launch_enabled = true
+password_style = "random"
+polkit_agent = true
+polkit_colorize_icons = true
+screen_time_colorize_icons = true
+settings_window_translucent = true
+umbriel_audio_provider_enabled = true
+umbriel_overview_close_on_launch_enabled = true
+umbriel_overview_type_to_launch_enabled = true
+
+    [shell.animation]
+    speed = 2.0000000298023224
+
+    [shell.launcher]
+    app_grid = true
+    categories = false
+    colorize_icons = true
+    compact = true
+    layout = "simple"
+    pinned = [ "zen-beta", "btop", "steam", "vesktop" ]
+    show_navigation_labels = false
+    show_session_button = false
+
+    [shell.panel]
+    transparency_mode = "glass"
+    wallpaper_placement = "floating"
+
+    [[shell.session.actions]]
+    action = "lock"
+    countdown_seconds = 0.0
+    enabled = true
+    shortcut = "1"
+    variant = "default"
+
+    [[shell.session.actions]]
+    action = "logout"
+    countdown_seconds = 0.0
+    enabled = true
+    shortcut = "2"
+    variant = "default"
+
+    [[shell.session.actions]]
+    action = "lock_and_suspend"
+    countdown_seconds = 0.0
+    enabled = false
+    shortcut = "3"
+    variant = "default"
+
+    [[shell.session.actions]]
+    action = "reboot"
+    countdown_seconds = 0.0
+    enabled = true
+    shortcut = "3"
+    variant = "default"
+
+    [[shell.session.actions]]
+    action = "shutdown"
+    countdown_seconds = 3.0
+    enabled = true
+    shortcut = "4"
+    variant = "destructive"
+
+    [shell.shadow]
+    direction = "down_right"
+
+    [shell.window_switcher]
+    colorize_icons = true
+
+[theme]
+builtin = "Noctalia"
+community_palette = "Oxocarbon"
+mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "vibrant"
+
+    [theme.templates]
+    builtin_ids = [ "btop", "helix", "kitty", "umbriel" ]
+    community_ids = [ "spicetify", "pywalfox", "discord", "blender", "prismlauncher", "steam", "fastfetch", "yazi" ]
+
+[wallpaper]
+directory = "~/wallpapers"
+fill_mode = "fit"
+
+    [wallpaper.default]
+    path = "/home/jr/wallpapers/0aeb7e0b07c4efe6f993f47ed60deabf21b77e8113c64531ea36950f687c424c.jpg"
+
+    [wallpaper.last]
+    path = "/home/jr/.cache/noctalia/mpvpaper/HDMI-A-1_static.jpg"
+
+    [wallpaper.monitors.DP-1]
+    path = "/home/jr/.cache/noctalia/mpvpaper/__static.jpg"
+
+    [wallpaper.monitors.HDMI-A-1]
+    path = "/home/jr/.cache/noctalia/mpvpaper/HDMI-A-1_static.jpg"
+
+[weather]
+unit = "imperial"
+
+[widget.active_window]
+colorize_icons = true
+
+[widget.bar]
+type = "noctalia/umbriel-companion:bar"
+
+[widget.bar_2]
+type = "prponkshe/umbriel-displays:bar"
+
+[widget.battery]
+enabled = false
+
+[widget.bluetooth]
+peek = true
+peek_delay_ms = 500
+show_label = true
+
+[widget.clock]
+format = "{:%I:%M}"
+
+[widget.media]
+peek = true
+peek_delay_ms = 300
+rotate_album_art = true
+
+[widget.mpvpaper]
+type = "noctalia/mpvpaper:mpvpaper"
+
+[widget.network]
+peek = true
+peek_delay_ms = 500
+
+[widget.soundcore]
+color = "secondary"
+icon_color = "primary"
+type = "sankity/soundcore-buds:soundcore"
+
+[widget.soundcore_2]
+type = "sankity/soundcore-buds:soundcore"
+
+[widget.taskbar]
+colorize_icons = true
+enabled = false
+inactive_opacity = 0.10000000000000001
+
+[widget.tray]
+colorize_icons = true
+hidden = [ "blueman" ]
+
+[widget.updates]
+type = "dmopp/nixos-updates:updates"
+
+[widget.updates_2]
+enabled = false
+type = "dmopp/nixos-updates:updates"
+
+[widget.volume]
+enabled = false
+
+[widget.w-engine-widget]
+type = "tadomika_ari/w-engine:w-engine-widget"
+
+[widget.workspaces]
+active_pill_size = 1.2000000000000002
+colorize_icons = true
+empty_color = "secondary_container"

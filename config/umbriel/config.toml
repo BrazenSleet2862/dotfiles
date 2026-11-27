@@ -1,0 +1,28 @@
+[include]
+files = [
+"outputs.toml",
+"inputs.toml",
+"keybinds.toml",
+"layout.toml",
+"window-rules.toml",
+"appearance.toml",    
+"animations.toml",
+"shaders/animations/beam/effect.toml",
+"shaders/animations/accent-pulse/effect.toml",
+"shaders/animations/workspace-noctalia-wave/effect.toml",
+"shaders/cursor/ghost-thread/effect.toml",
+"shaders/animations/ghostly-tear-wave/effect.toml",
+"shaders/animations/ghostly-tear/effect.toml",
+]
+
+[include.optional]
+files = ["noctalia.toml"]
+
+
+[general]
+autostart = [ "noctalia" ]
+mod_key = "Super"
+xwayland = true
+show_cheatsheet = false
+focus_on_activate = true
+honor_restored_maximize = false

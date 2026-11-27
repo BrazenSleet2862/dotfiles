@@ -1,0 +1,23 @@
+[input]
+middle_click_paste = true
+
+[input.keyboard]
+layout = "us"
+numlock_toggle = true
+
+[input.mouse]
+natural_scroll = false
+sensitivity = 0.0
+scroll_wheel_step = 60
+
+[input.cursor]
+theme = "Nordzy-catppuccin-frappe-sapphire"
+size = 24
+hardware_cursor = false
+follows_focus = true
+hide_when_typing = true
+hide_timeout_ms = 5000
+
+[input.focus]
+follows_mouse = "sloppy"
+follows_mouse_max_scroll = 0.9

@@ -1,0 +1,6 @@
+# [flavor]
+# dark = "dracula"
+
+[flavor]
+dark = "noctalia"
+light = "noctalia"
